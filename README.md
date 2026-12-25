@@ -2,7 +2,7 @@
 
 Hi! I'm Vishal, someone who enjoys working with data, understanding businesses, and exploring technology.
 
-I currently work at Altius, where I get to understand how e-commerce businesses operate and how data helps track business performance.
+I currently work at Altius, where I get a closer look at how e-commerce businesses work across different marketplaces. My experience has helped me understand how sales, customer activity, product performance, and business decisions are connected.
 
 I'm curious about how businesses grow, how data helps people make better decisions, and how technology can make everyday work smarter.
 
