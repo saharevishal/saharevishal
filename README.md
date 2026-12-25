@@ -1,12 +1,9 @@
-- 👋 Hi, I’m @saharevishal
-- 👀 I’m interested in data science and machine learning
-- 🌱  Certified in Data Science and AI/ML .
-- 💼 I’m looking to collaborate on data analyst and data scientist projects
-- 📫  Reach me at: vishalsahare922@gmail.com
-- 😄 Pronouns: he/him
-  
+## About Me
 
-<!---
-saharevishal/saharevishal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Hi! I'm Vishal, someone who enjoys working with data, understanding businesses, and exploring technology.
+
+I currently work at Altius, where I get to understand how e-commerce businesses operate and how data helps track business performance.
+
+I'm curious about how businesses grow, how data helps people make better decisions, and how technology can make everyday work smarter.
+
+I believe the best way to learn is by building, experimenting, and solving real-world problems. I'm always curious to learn something new and improve along the way.
