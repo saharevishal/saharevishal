@@ -23,3 +23,7 @@ I believe the best way to learn is by building, experimenting, and solving real-
 ## Currently Learning
 
 Deepening my knowledge of Python, SQL, Machine Learning, and AI.
+
+## Connect With Me
+
+- **Email:** [vishalsahare922@gmail.com](mailto:vishalsahare922@gmail.com)
