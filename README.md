@@ -10,25 +10,8 @@ I believe the best way to learn is by building, experimenting, and solving real-
 
 ## Skills & Tools
 
-**Data & Analytics**
-- SQL
-- Excel
-- Power BI
-- Tableau
-
-**Programming & Data Analysis**
-- Python
-- Pandas
-- NumPy
-
-**Machine Learning & AI**
-- Scikit-learn
-- Machine Learning
-- Deep Learning
-
-**Soft Skills**
-- Analytical Thinking
-- Problem Solving
-- Business Understanding
-- Communication
-- Continuous Learning
+- **Programming:** Python, SQL
+- **Data & BI:** Excel, Power BI, Tableau
+- **Data Libraries:** Pandas, NumPy
+- **Machine Learning:** Scikit-learn, Deep Learning
+- **Soft Skills:** Problem Solving, Analytical Thinking, Communication, Business Understanding
