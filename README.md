@@ -16,8 +16,6 @@ I believe the best way to learn is by building, experimenting, and solving real-
 - **Machine Learning:** Scikit-learn, Deep Learning
 - **Soft Skills:** Problem Solving, Analytical Thinking, Communication, Business Understanding
 
-## Selected Projects
+## Selected Project
 
-- **Customer Retention & CLV Analysis** — Explored customer retention, RFM segments, churn risk, customer lifetime value, and revenue at risk to support targeted retention strategies.
-- **E-commerce Customer & Sales Analytics** — Developed a Power BI analysis of product performance, ratings, reviews, and discounts.
-- **D-Mart Sales Analysis** — Used SQL and Power BI to analyze sales data and present business insights.
+- **Customer Retention & CLV Analysis** — Analyzed customer retention, RFM segments, churn risk, customer lifetime value, and revenue at risk to recommend targeted retention strategies.
