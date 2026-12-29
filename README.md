@@ -19,3 +19,7 @@ I believe the best way to learn is by building, experimenting, and solving real-
 ## Selected Project
 
 - **Customer Retention & CLV Analysis** — Analyzed customer retention, RFM segments, churn risk, customer lifetime value, and revenue at risk to recommend targeted retention strategies.
+
+## Currently Learning
+
+Deepening my knowledge of Python, SQL, Machine Learning, and AI.
